@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thai Travel | เที่ยวไทยไปด้วยกัน</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Thai Travel</h1>
+        <p>เที่ยวไทยไปด้วยกัน ค้นพบสถานที่ท่องเที่ยวที่สวยงาม</p>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h2>ค้นหาสถานที่ท่องเที่ยว</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="ค้นหาชื่อสถานที่หรือจังหวัด..."
+            >
+
+            <div class="filter-buttons">
+                <button onclick="filterPlaces('ทั้งหมด')">ทั้งหมด</button>
+                <button onclick="filterPlaces('ทะเล')">ทะเล</button>
+                <button onclick="filterPlaces('ภูเขา')">ภูเขา</button>
+                <button onclick="filterPlaces('วัด')">วัด</button>
+            </div>
+        </section>
+
+        <section class="places-section">
+            <h2>สถานที่ท่องเที่ยวแนะนำ</h2>
+
+            <div id="placesContainer" class="places-container">
+            </div>
+
+            <p id="noResult" style="display:none;">
+                ไม่พบสถานที่ท่องเที่ยว
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Thai Travel | เว็บไซต์แนะนำสถานที่ท่องเที่ยวไทย</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
